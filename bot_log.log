@@ -1,0 +1,987 @@
+2025-10-16 23:58:27,670 - INFO - Loaded config from C:\Users\gerbera\Desktop\Parser V3.0\config.yaml
+2025-10-16 23:58:27,671 - INFO - Loaded 56 direct mappings and 56 parent mappings
+2025-10-16 23:58:28,202 - INFO - 🚀 Starting bot initialization...
+2025-10-16 23:58:28,204 - INFO - Loaded 572 message links
+2025-10-16 23:58:28,204 - INFO - Loaded 79 checkpoints
+2025-10-16 23:58:28,204 - INFO - Bot components initialized successfully
+2025-10-16 23:58:28,204 - INFO - ✅ Bot components initialized successfully
+2025-10-16 23:58:28,205 - INFO - 🔍 Health check loop started
+2025-10-16 23:58:28,205 - INFO - 🧹 Memory cleanup task started
+2025-10-16 23:58:31,439 - INFO - 🚀 Бот запущено, починаю ініціалізацію...
+2025-10-16 23:58:31,439 - INFO - Started worker for channel 1409805939225395200
+2025-10-16 23:58:31,439 - INFO - Started worker for channel 1409805939225395200
+2025-10-16 23:58:31,439 - INFO - Started worker for channel 1409805054252417105
+2025-10-16 23:58:31,439 - INFO - Started worker for channel 1409805054252417105
+2025-10-16 23:58:31,439 - INFO - Started worker for channel 1409806099632226436
+2025-10-16 23:58:31,440 - INFO - Started worker for channel 1409806099632226436
+2025-10-16 23:58:31,440 - INFO - Started worker for channel 1409805698639859843
+2025-10-16 23:58:31,440 - INFO - Started worker for channel 1409805698639859843
+2025-10-16 23:58:31,440 - INFO - Started worker for channel 1427208931855568980
+2025-10-16 23:58:31,440 - INFO - Started worker for channel 1427208931855568980
+2025-10-16 23:58:31,440 - INFO - Started worker for channel 1410685017579065424
+2025-10-16 23:58:31,440 - INFO - Started worker for channel 1410685017579065424
+2025-10-16 23:58:31,440 - INFO - Started worker for channel 1410684877979910325
+2025-10-16 23:58:31,440 - INFO - Started worker for channel 1410684877979910325
+2025-10-16 23:58:31,441 - INFO - Started worker for channel 1379424897616318535
+2025-10-16 23:58:31,441 - INFO - Started worker for channel 1379424897616318535
+2025-10-16 23:58:31,441 - INFO - Started worker for channel 1379446979829956618
+2025-10-16 23:58:31,441 - INFO - Started worker for channel 1379446979829956618
+2025-10-16 23:58:31,441 - INFO - Started worker for channel 1379419532216635402
+2025-10-16 23:58:31,441 - INFO - Started worker for channel 1379419532216635402
+2025-10-16 23:58:31,441 - INFO - Started worker for channel 1379419560100495502
+2025-10-16 23:58:31,441 - INFO - Started worker for channel 1379419560100495502
+2025-10-16 23:58:31,442 - INFO - Started worker for channel 1411988404249296928
+2025-10-16 23:58:31,442 - INFO - Started worker for channel 1411988404249296928
+2025-10-16 23:58:31,442 - INFO - Started worker for channel 1411988720692887592
+2025-10-16 23:58:31,442 - INFO - Started worker for channel 1411988720692887592
+2025-10-16 23:58:31,442 - INFO - Started worker for channel 1411989089963606086
+2025-10-16 23:58:31,442 - INFO - Started worker for channel 1411989089963606086
+2025-10-16 23:58:31,442 - INFO - Started worker for channel 1379446809612779611
+2025-10-16 23:58:31,442 - INFO - Started worker for channel 1379446809612779611
+2025-10-16 23:58:31,442 - INFO - Started worker for channel 1379418407816003705
+2025-10-16 23:58:31,443 - INFO - Started worker for channel 1379418407816003705
+2025-10-16 23:58:31,443 - INFO - Started worker for channel 1379186367980114031
+2025-10-16 23:58:31,443 - INFO - Started worker for channel 1379186367980114031
+2025-10-16 23:58:31,443 - INFO - Started worker for channel 1379446575511769181
+2025-10-16 23:58:31,443 - INFO - Started worker for channel 1379446575511769181
+2025-10-16 23:58:31,443 - INFO - Started worker for channel 1379186369087406131
+2025-10-16 23:58:31,443 - INFO - Started worker for channel 1379186369087406131
+2025-10-16 23:58:31,443 - INFO - Started worker for channel 1379184272597979176
+2025-10-16 23:58:31,443 - INFO - Started worker for channel 1379184272597979176
+2025-10-16 23:58:31,444 - INFO - Started worker for channel 1379184317095481364
+2025-10-16 23:58:31,444 - INFO - Started worker for channel 1379184317095481364
+2025-10-16 23:58:31,444 - INFO - Started worker for channel 1379184207850504222
+2025-10-16 23:58:31,444 - INFO - Started worker for channel 1379184207850504222
+2025-10-16 23:58:31,444 - INFO - Started worker for channel 1379367920819376208
+2025-10-16 23:58:31,444 - INFO - Started worker for channel 1379367920819376208
+2025-10-16 23:58:31,444 - INFO - Started worker for channel 1379367961428623370
+2025-10-16 23:58:31,445 - INFO - Started worker for channel 1379367961428623370
+2025-10-16 23:58:31,445 - INFO - Started worker for channel 1412702231849074769
+2025-10-16 23:58:31,445 - INFO - Started worker for channel 1412702231849074769
+2025-10-16 23:58:31,445 - INFO - Started worker for channel 1414548284508344432
+2025-10-16 23:58:31,445 - INFO - Started worker for channel 1414548284508344432
+2025-10-16 23:58:31,445 - INFO - Started worker for channel 1379143457964032060
+2025-10-16 23:58:31,445 - INFO - Started worker for channel 1379143457964032060
+2025-10-16 23:58:31,445 - INFO - Started worker for channel 1379143565107789844
+2025-10-16 23:58:31,446 - INFO - Started worker for channel 1379143565107789844
+2025-10-16 23:58:31,446 - INFO - Started worker for channel 1379441248166875226
+2025-10-16 23:58:31,446 - INFO - Started worker for channel 1379441248166875226
+2025-10-16 23:58:31,446 - INFO - Started worker for channel 1379111962989957214
+2025-10-16 23:58:31,446 - INFO - Started worker for channel 1379111962989957214
+2025-10-16 23:58:31,446 - INFO - Started worker for channel 1379109958519492768
+2025-10-16 23:58:31,446 - INFO - Started worker for channel 1379109958519492768
+2025-10-16 23:58:31,446 - INFO - Started worker for channel 1379111537704304741
+2025-10-16 23:58:31,447 - INFO - Started worker for channel 1379111537704304741
+2025-10-16 23:58:31,447 - INFO - Started worker for channel 1410170279132532817
+2025-10-16 23:58:31,447 - INFO - Started worker for channel 1410170279132532817
+2025-10-16 23:58:31,447 - INFO - Started worker for channel 1379443804465135718
+2025-10-16 23:58:31,447 - INFO - Started worker for channel 1379443804465135718
+2025-10-16 23:58:31,447 - INFO - Started worker for channel 1379148846839369748
+2025-10-16 23:58:31,447 - INFO - Started worker for channel 1379148846839369748
+2025-10-16 23:58:31,448 - INFO - Started worker for channel 1379149059394244658
+2025-10-16 23:58:31,448 - INFO - Started worker for channel 1379149059394244658
+2025-10-16 23:58:31,448 - INFO - Started worker for channel 1379149077991915622
+2025-10-16 23:58:31,448 - INFO - Started worker for channel 1379149077991915622
+2025-10-16 23:58:31,448 - INFO - Started worker for channel 1379149099969806458
+2025-10-16 23:58:31,448 - INFO - Started worker for channel 1379149099969806458
+2025-10-16 23:58:31,449 - INFO - Started worker for channel 1379149148418347150
+2025-10-16 23:58:31,449 - INFO - Started worker for channel 1379149148418347150
+2025-10-16 23:58:31,449 - INFO - Started worker for channel 1379145836474269736
+2025-10-16 23:58:31,449 - INFO - Started worker for channel 1379145836474269736
+2025-10-16 23:58:31,449 - INFO - Started worker for channel 1379145891021066393
+2025-10-16 23:58:31,449 - INFO - Started worker for channel 1379145891021066393
+2025-10-16 23:58:31,449 - INFO - Started worker for channel 1379144997965664457
+2025-10-16 23:58:31,449 - INFO - Started worker for channel 1379144997965664457
+2025-10-16 23:58:31,450 - INFO - Started worker for channel 1379148686138937415
+2025-10-16 23:58:31,450 - INFO - Started worker for channel 1379148686138937415
+2025-10-16 23:58:31,450 - INFO - Started worker for channel 1407005425261478028
+2025-10-16 23:58:31,450 - INFO - Started worker for channel 1407005425261478028
+2025-10-16 23:58:31,450 - INFO - Started worker for channel 1407072139009458269
+2025-10-16 23:58:31,450 - INFO - Started worker for channel 1407072139009458269
+2025-10-16 23:58:31,450 - INFO - Started worker for channel 1410299679387947181
+2025-10-16 23:58:31,450 - INFO - Started worker for channel 1410299679387947181
+2025-10-16 23:58:31,451 - INFO - Started worker for channel 1428067067113898227
+2025-10-16 23:58:31,451 - INFO - Started worker for channel 1428067067113898227
+2025-10-16 23:58:31,451 - INFO - Started worker for channel 1407006152281292903
+2025-10-16 23:58:31,451 - INFO - Started worker for channel 1407006152281292903
+2025-10-16 23:58:31,451 - INFO - Started worker for channel 1412730180979654657
+2025-10-16 23:58:31,452 - INFO - Started worker for channel 1412730180979654657
+2025-10-16 23:58:31,452 - INFO - Started worker for channel 1412744113316561027
+2025-10-16 23:58:31,452 - INFO - Started worker for channel 1412744113316561027
+2025-10-16 23:58:31,452 - INFO - Started worker for channel 1413423893280067714
+2025-10-16 23:58:31,452 - INFO - Started worker for channel 1413423893280067714
+2025-10-16 23:58:31,452 - INFO - Started worker for channel 1379185227720560711
+2025-10-16 23:58:31,453 - INFO - Started worker for channel 1379185227720560711
+2025-10-16 23:58:31,453 - INFO - Started worker for channel 1379185139308822638
+2025-10-16 23:58:31,453 - INFO - Started worker for channel 1379185139308822638
+2025-10-16 23:58:31,453 - INFO - Started worker for channel 1379097506113130636
+2025-10-16 23:58:31,453 - INFO - Started worker for channel 1379097506113130636
+2025-10-16 23:58:31,453 - INFO - Started worker for channel 1379144559308574823
+2025-10-16 23:58:31,454 - INFO - Started worker for channel 1379144559308574823
+2025-10-16 23:58:31,454 - INFO - Started worker for channel 1379144494095798312
+2025-10-16 23:58:31,454 - INFO - Started worker for channel 1379144494095798312
+2025-10-16 23:58:31,454 - INFO - Starting full automatic resync of all channels
+2025-10-16 23:58:31,454 - INFO - Bot initialization complete
+2025-10-16 23:58:31,455 - INFO - Starting full resync of 56 channels
+2025-10-16 23:58:31,455 - INFO - 🔄 Starting sync of channel ⛏️┊фармінг-стратегії → TG -1002684811671
+2025-10-16 23:58:31,455 - INFO - 📥 Collecting messages from Discord...
+2025-10-16 23:58:31,728 - INFO - ✅ Found 3 messages in channel ⛏️┊фармінг-стратегії
+2025-10-16 23:58:31,728 - INFO - ✅ Channel ⛏️┊фармінг-стратегії sync completed!
+2025-10-16 23:58:31,728 - INFO - 🔄 Starting sync of channel ⚙️┊інструментарій → TG -1002684811671
+2025-10-16 23:58:31,728 - INFO - 📥 Collecting messages from Discord...
+2025-10-16 23:58:31,973 - INFO - ✅ Found 1 messages in channel ⚙️┊інструментарій
+2025-10-16 23:58:31,973 - INFO - ✅ Channel ⚙️┊інструментарій sync completed!
+2025-10-16 23:58:31,973 - INFO - 🔄 Starting sync of channel 💲┊стейбл-стратегії → TG -1002684811671
+2025-10-16 23:58:31,973 - INFO - 📥 Collecting messages from Discord...
+2025-10-16 23:58:32,189 - INFO - ✅ Found 1 messages in channel 💲┊стейбл-стратегії
+2025-10-16 23:58:32,189 - INFO - ✅ Channel 💲┊стейбл-стратегії sync completed!
+2025-10-16 23:58:32,189 - INFO - 🔄 Starting sync of channel ☀️┊лендінг-стратегії → TG -1002684811671
+2025-10-16 23:58:32,189 - INFO - 📥 Collecting messages from Discord...
+2025-10-16 23:58:32,480 - INFO - ✅ Found 1 messages in channel ☀️┊лендінг-стратегії
+2025-10-16 23:58:32,480 - INFO - ✅ Channel ☀️┊лендінг-стратегії sync completed!
+2025-10-16 23:58:32,480 - INFO - 🔄 Starting sync of channel 📢анонси → TG -1002684811671
+2025-10-16 23:58:32,481 - INFO - 📥 Collecting messages from Discord...
+2025-10-16 23:58:32,746 - INFO - ✅ Found 1 messages in channel 📢анонси
+2025-10-16 23:58:32,746 - INFO - ✅ Channel 📢анонси sync completed!
+2025-10-16 23:58:32,746 - INFO - 🔄 Starting sync of channel 📰┊анонси-та-апдейти → TG -1002684811671
+2025-10-16 23:58:32,746 - INFO - 📥 Collecting messages from Discord...
+2025-10-16 23:58:33,063 - INFO - ✅ Found 6 messages in channel 📰┊анонси-та-апдейти
+2025-10-16 23:58:35,330 - INFO - ✅ Channel 📰┊анонси-та-апдейти sync completed!
+2025-10-16 23:58:35,330 - INFO - 🔄 Starting sync of channel ⚒️┊інструментарій → TG -1002684811671
+2025-10-16 23:58:35,330 - INFO - 📥 Collecting messages from Discord...
+2025-10-16 23:58:35,667 - INFO - ✅ Found 2 messages in channel ⚒️┊інструментарій
+2025-10-16 23:58:35,668 - INFO - ✅ Channel ⚒️┊інструментарій sync completed!
+2025-10-16 23:58:35,668 - INFO - 🔄 Starting sync of channel 💡┊ідеї-по-тємкам → TG -1002684811671
+2025-10-16 23:58:35,668 - INFO - 📥 Collecting messages from Discord...
+2025-10-16 23:58:35,985 - INFO - ✅ Found 12 messages in channel 💡┊ідеї-по-тємкам
+2025-10-16 23:58:39,108 - INFO - ✅ Channel 💡┊ідеї-по-тємкам sync completed!
+2025-10-16 23:58:39,108 - INFO - 🔄 Starting sync of channel 🌈┊анонсіки → TG -1002684811671
+2025-10-16 23:58:39,108 - INFO - 📥 Collecting messages from Discord...
+2025-10-16 23:58:39,429 - INFO - ✅ Found 5 messages in channel 🌈┊анонсіки
+2025-10-16 23:58:39,429 - INFO - ✅ Channel 🌈┊анонсіки sync completed!
+2025-10-16 23:58:39,429 - INFO - 🔄 Starting sync of channel 🕋┊official-links → TG -1002684811671
+2025-10-16 23:58:39,429 - INFO - 📥 Collecting messages from Discord...
+2025-10-16 23:58:39,761 - INFO - ✅ Found 4 messages in channel 🕋┊official-links
+2025-10-16 23:58:39,761 - INFO - ✅ Channel 🕋┊official-links sync completed!
+2025-10-16 23:58:39,761 - INFO - 🔄 Starting sync of channel 🎑┊buidlpad → TG -1002684811671
+2025-10-16 23:58:39,762 - INFO - 📥 Collecting messages from Discord...
+2025-10-16 23:58:40,152 - INFO - ✅ Found 6 messages in channel 🎑┊buidlpad
+2025-10-16 23:58:42,156 - INFO - ✅ Channel 🎑┊buidlpad sync completed!
+2025-10-16 23:58:42,156 - INFO - 🔄 Starting sync of channel 🌅┊legion → TG -1002684811671
+2025-10-16 23:58:42,157 - INFO - 📥 Collecting messages from Discord...
+2025-10-16 23:58:42,409 - INFO - ✅ Found 2 messages in channel 🌅┊legion
+2025-10-16 23:58:43,641 - INFO - Received signal 2, initiating shutdown...
+2025-10-16 23:58:43,641 - INFO - 🛑 Shutdown signal received
+2025-10-16 23:58:43,642 - INFO - 🧹 Starting cleanup...
+2025-10-16 23:58:43,785 - INFO - ✅ Discord client closed
+2025-10-16 23:58:43,792 - INFO - 💾 Data saved successfully
+2025-10-16 23:58:43,793 - INFO - 🏁 Bot shutdown complete
+2025-10-16 23:59:41,882 - INFO - Loaded config from C:\Users\gerbera\Desktop\Parser V3.0\config.yaml
+2025-10-16 23:59:41,883 - INFO - Loaded 56 direct mappings and 56 parent mappings
+2025-10-16 23:59:42,386 - INFO - 🚀 Starting bot initialization...
+2025-10-16 23:59:42,388 - INFO - Loaded 572 message links
+2025-10-16 23:59:42,389 - INFO - Loaded 79 checkpoints
+2025-10-16 23:59:42,389 - INFO - Bot components initialized successfully
+2025-10-16 23:59:42,389 - INFO - ✅ Bot components initialized successfully
+2025-10-16 23:59:42,389 - INFO - 🔍 Health check loop started
+2025-10-16 23:59:42,389 - INFO - 🧹 Memory cleanup task started
+2025-10-16 23:59:45,527 - INFO - 🚀 Бот запущено, починаю ініціалізацію...
+2025-10-16 23:59:45,527 - INFO - Started worker for channel 1409805939225395200
+2025-10-16 23:59:45,528 - INFO - Started worker for channel 1409805939225395200
+2025-10-16 23:59:45,528 - INFO - Started worker for channel 1409805054252417105
+2025-10-16 23:59:45,528 - INFO - Started worker for channel 1409805054252417105
+2025-10-16 23:59:45,528 - INFO - Started worker for channel 1409806099632226436
+2025-10-16 23:59:45,529 - INFO - Started worker for channel 1409806099632226436
+2025-10-16 23:59:45,529 - INFO - Started worker for channel 1409805698639859843
+2025-10-16 23:59:45,529 - INFO - Started worker for channel 1409805698639859843
+2025-10-16 23:59:45,529 - INFO - Started worker for channel 1427208931855568980
+2025-10-16 23:59:45,529 - INFO - Started worker for channel 1427208931855568980
+2025-10-16 23:59:45,529 - INFO - Started worker for channel 1410685017579065424
+2025-10-16 23:59:45,529 - INFO - Started worker for channel 1410685017579065424
+2025-10-16 23:59:45,530 - INFO - Started worker for channel 1410684877979910325
+2025-10-16 23:59:45,530 - INFO - Started worker for channel 1410684877979910325
+2025-10-16 23:59:45,530 - INFO - Started worker for channel 1379424897616318535
+2025-10-16 23:59:45,530 - INFO - Started worker for channel 1379424897616318535
+2025-10-16 23:59:45,530 - INFO - Started worker for channel 1379446979829956618
+2025-10-16 23:59:45,531 - INFO - Started worker for channel 1379446979829956618
+2025-10-16 23:59:45,532 - INFO - Started worker for channel 1379419532216635402
+2025-10-16 23:59:45,532 - INFO - Started worker for channel 1379419532216635402
+2025-10-16 23:59:45,532 - INFO - Started worker for channel 1379419560100495502
+2025-10-16 23:59:45,532 - INFO - Started worker for channel 1379419560100495502
+2025-10-16 23:59:45,532 - INFO - Started worker for channel 1411988404249296928
+2025-10-16 23:59:45,533 - INFO - Started worker for channel 1411988404249296928
+2025-10-16 23:59:45,533 - INFO - Started worker for channel 1411988720692887592
+2025-10-16 23:59:45,533 - INFO - Started worker for channel 1411988720692887592
+2025-10-16 23:59:45,533 - INFO - Started worker for channel 1411989089963606086
+2025-10-16 23:59:45,533 - INFO - Started worker for channel 1411989089963606086
+2025-10-16 23:59:45,534 - INFO - Started worker for channel 1379446809612779611
+2025-10-16 23:59:45,534 - INFO - Started worker for channel 1379446809612779611
+2025-10-16 23:59:45,534 - INFO - Started worker for channel 1379418407816003705
+2025-10-16 23:59:45,534 - INFO - Started worker for channel 1379418407816003705
+2025-10-16 23:59:45,534 - INFO - Started worker for channel 1379186367980114031
+2025-10-16 23:59:45,535 - INFO - Started worker for channel 1379186367980114031
+2025-10-16 23:59:45,535 - INFO - Started worker for channel 1379446575511769181
+2025-10-16 23:59:45,535 - INFO - Started worker for channel 1379446575511769181
+2025-10-16 23:59:45,535 - INFO - Started worker for channel 1379186369087406131
+2025-10-16 23:59:45,535 - INFO - Started worker for channel 1379186369087406131
+2025-10-16 23:59:45,536 - INFO - Started worker for channel 1379184272597979176
+2025-10-16 23:59:45,536 - INFO - Started worker for channel 1379184272597979176
+2025-10-16 23:59:45,540 - INFO - Started worker for channel 1379184317095481364
+2025-10-16 23:59:45,541 - INFO - Started worker for channel 1379184317095481364
+2025-10-16 23:59:45,541 - INFO - Started worker for channel 1379184207850504222
+2025-10-16 23:59:45,542 - INFO - Started worker for channel 1379184207850504222
+2025-10-16 23:59:45,542 - INFO - Started worker for channel 1379367920819376208
+2025-10-16 23:59:45,542 - INFO - Started worker for channel 1379367920819376208
+2025-10-16 23:59:45,544 - INFO - Started worker for channel 1379367961428623370
+2025-10-16 23:59:45,545 - INFO - Started worker for channel 1379367961428623370
+2025-10-16 23:59:45,545 - INFO - Started worker for channel 1412702231849074769
+2025-10-16 23:59:45,545 - INFO - Started worker for channel 1412702231849074769
+2025-10-16 23:59:45,546 - INFO - Started worker for channel 1414548284508344432
+2025-10-16 23:59:45,546 - INFO - Started worker for channel 1414548284508344432
+2025-10-16 23:59:45,546 - INFO - Started worker for channel 1379143457964032060
+2025-10-16 23:59:45,546 - INFO - Started worker for channel 1379143457964032060
+2025-10-16 23:59:45,546 - INFO - Started worker for channel 1379143565107789844
+2025-10-16 23:59:45,547 - INFO - Started worker for channel 1379143565107789844
+2025-10-16 23:59:45,547 - INFO - Started worker for channel 1379441248166875226
+2025-10-16 23:59:45,547 - INFO - Started worker for channel 1379441248166875226
+2025-10-16 23:59:45,547 - INFO - Started worker for channel 1379111962989957214
+2025-10-16 23:59:45,547 - INFO - Started worker for channel 1379111962989957214
+2025-10-16 23:59:45,548 - INFO - Started worker for channel 1379109958519492768
+2025-10-16 23:59:45,548 - INFO - Started worker for channel 1379109958519492768
+2025-10-16 23:59:45,548 - INFO - Started worker for channel 1379111537704304741
+2025-10-16 23:59:45,548 - INFO - Started worker for channel 1379111537704304741
+2025-10-16 23:59:45,548 - INFO - Started worker for channel 1410170279132532817
+2025-10-16 23:59:45,549 - INFO - Started worker for channel 1410170279132532817
+2025-10-16 23:59:45,549 - INFO - Started worker for channel 1379443804465135718
+2025-10-16 23:59:45,549 - INFO - Started worker for channel 1379443804465135718
+2025-10-16 23:59:45,549 - INFO - Started worker for channel 1379148846839369748
+2025-10-16 23:59:45,550 - INFO - Started worker for channel 1379148846839369748
+2025-10-16 23:59:45,550 - INFO - Started worker for channel 1379149059394244658
+2025-10-16 23:59:45,550 - INFO - Started worker for channel 1379149059394244658
+2025-10-16 23:59:45,550 - INFO - Started worker for channel 1379149077991915622
+2025-10-16 23:59:45,550 - INFO - Started worker for channel 1379149077991915622
+2025-10-16 23:59:45,550 - INFO - Started worker for channel 1379149099969806458
+2025-10-16 23:59:45,551 - INFO - Started worker for channel 1379149099969806458
+2025-10-16 23:59:45,551 - INFO - Started worker for channel 1379149148418347150
+2025-10-16 23:59:45,551 - INFO - Started worker for channel 1379149148418347150
+2025-10-16 23:59:45,551 - INFO - Started worker for channel 1379145836474269736
+2025-10-16 23:59:45,551 - INFO - Started worker for channel 1379145836474269736
+2025-10-16 23:59:45,551 - INFO - Started worker for channel 1379145891021066393
+2025-10-16 23:59:45,552 - INFO - Started worker for channel 1379145891021066393
+2025-10-16 23:59:45,552 - INFO - Started worker for channel 1379144997965664457
+2025-10-16 23:59:45,552 - INFO - Started worker for channel 1379144997965664457
+2025-10-16 23:59:45,552 - INFO - Started worker for channel 1379148686138937415
+2025-10-16 23:59:45,552 - INFO - Started worker for channel 1379148686138937415
+2025-10-16 23:59:45,552 - INFO - Started worker for channel 1407005425261478028
+2025-10-16 23:59:45,552 - INFO - Started worker for channel 1407005425261478028
+2025-10-16 23:59:45,553 - INFO - Started worker for channel 1407072139009458269
+2025-10-16 23:59:45,553 - INFO - Started worker for channel 1407072139009458269
+2025-10-16 23:59:45,553 - INFO - Started worker for channel 1410299679387947181
+2025-10-16 23:59:45,553 - INFO - Started worker for channel 1410299679387947181
+2025-10-16 23:59:45,553 - INFO - Started worker for channel 1428067067113898227
+2025-10-16 23:59:45,553 - INFO - Started worker for channel 1428067067113898227
+2025-10-16 23:59:45,554 - INFO - Started worker for channel 1407006152281292903
+2025-10-16 23:59:45,554 - INFO - Started worker for channel 1407006152281292903
+2025-10-16 23:59:45,554 - INFO - Started worker for channel 1412730180979654657
+2025-10-16 23:59:45,554 - INFO - Started worker for channel 1412730180979654657
+2025-10-16 23:59:45,554 - INFO - Started worker for channel 1412744113316561027
+2025-10-16 23:59:45,554 - INFO - Started worker for channel 1412744113316561027
+2025-10-16 23:59:45,554 - INFO - Started worker for channel 1413423893280067714
+2025-10-16 23:59:45,555 - INFO - Started worker for channel 1413423893280067714
+2025-10-16 23:59:45,555 - INFO - Started worker for channel 1379185227720560711
+2025-10-16 23:59:45,555 - INFO - Started worker for channel 1379185227720560711
+2025-10-16 23:59:45,555 - INFO - Started worker for channel 1379185139308822638
+2025-10-16 23:59:45,555 - INFO - Started worker for channel 1379185139308822638
+2025-10-16 23:59:45,556 - INFO - Started worker for channel 1379097506113130636
+2025-10-16 23:59:45,556 - INFO - Started worker for channel 1379097506113130636
+2025-10-16 23:59:45,556 - INFO - Started worker for channel 1379144559308574823
+2025-10-16 23:59:45,556 - INFO - Started worker for channel 1379144559308574823
+2025-10-16 23:59:45,556 - INFO - Started worker for channel 1379144494095798312
+2025-10-16 23:59:45,556 - INFO - Started worker for channel 1379144494095798312
+2025-10-16 23:59:45,556 - INFO - Starting full automatic resync of all channels
+2025-10-16 23:59:45,556 - INFO - Bot initialization complete
+2025-10-16 23:59:45,557 - INFO - Starting full resync of 56 channels
+2025-10-16 23:59:45,557 - INFO - 🔄 Starting sync of channel ⛏️┊фармінг-стратегії → TG -1002684811671
+2025-10-16 23:59:45,557 - INFO - 📥 Collecting messages from Discord...
+2025-10-16 23:59:45,973 - INFO - ✅ Found 3 messages in channel ⛏️┊фармінг-стратегії
+2025-10-16 23:59:45,973 - INFO - ✅ Channel ⛏️┊фармінг-стратегії sync completed!
+2025-10-16 23:59:45,973 - INFO - 🔄 Starting sync of channel ⚙️┊інструментарій → TG -1002684811671
+2025-10-16 23:59:45,974 - INFO - 📥 Collecting messages from Discord...
+2025-10-16 23:59:46,234 - INFO - ✅ Found 1 messages in channel ⚙️┊інструментарій
+2025-10-16 23:59:46,235 - INFO - ✅ Channel ⚙️┊інструментарій sync completed!
+2025-10-16 23:59:46,235 - INFO - 🔄 Starting sync of channel 💲┊стейбл-стратегії → TG -1002684811671
+2025-10-16 23:59:46,235 - INFO - 📥 Collecting messages from Discord...
+2025-10-16 23:59:46,485 - INFO - ✅ Found 1 messages in channel 💲┊стейбл-стратегії
+2025-10-16 23:59:46,485 - INFO - ✅ Channel 💲┊стейбл-стратегії sync completed!
+2025-10-16 23:59:46,485 - INFO - 🔄 Starting sync of channel ☀️┊лендінг-стратегії → TG -1002684811671
+2025-10-16 23:59:46,485 - INFO - 📥 Collecting messages from Discord...
+2025-10-16 23:59:46,723 - INFO - ✅ Found 1 messages in channel ☀️┊лендінг-стратегії
+2025-10-16 23:59:46,723 - INFO - ✅ Channel ☀️┊лендінг-стратегії sync completed!
+2025-10-16 23:59:46,723 - INFO - 🔄 Starting sync of channel 📢анонси → TG -1002684811671
+2025-10-16 23:59:46,724 - INFO - 📥 Collecting messages from Discord...
+2025-10-16 23:59:46,936 - INFO - ✅ Found 1 messages in channel 📢анонси
+2025-10-16 23:59:46,936 - INFO - ✅ Channel 📢анонси sync completed!
+2025-10-16 23:59:46,936 - INFO - 🔄 Starting sync of channel 📰┊анонси-та-апдейти → TG -1002684811671
+2025-10-16 23:59:46,937 - INFO - 📥 Collecting messages from Discord...
+2025-10-16 23:59:47,262 - INFO - ✅ Found 6 messages in channel 📰┊анонси-та-апдейти
+2025-10-16 23:59:49,620 - INFO - ✅ Channel 📰┊анонси-та-апдейти sync completed!
+2025-10-16 23:59:49,621 - INFO - 🔄 Starting sync of channel ⚒️┊інструментарій → TG -1002684811671
+2025-10-16 23:59:49,621 - INFO - 📥 Collecting messages from Discord...
+2025-10-16 23:59:49,862 - INFO - ✅ Found 2 messages in channel ⚒️┊інструментарій
+2025-10-16 23:59:49,862 - INFO - ✅ Channel ⚒️┊інструментарій sync completed!
+2025-10-16 23:59:49,862 - INFO - 🔄 Starting sync of channel 💡┊ідеї-по-тємкам → TG -1002684811671
+2025-10-16 23:59:49,862 - INFO - 📥 Collecting messages from Discord...
+2025-10-16 23:59:50,134 - INFO - ✅ Found 12 messages in channel 💡┊ідеї-по-тємкам
+2025-10-16 23:59:54,236 - INFO - ✅ Channel 💡┊ідеї-по-тємкам sync completed!
+2025-10-16 23:59:54,237 - INFO - 🔄 Starting sync of channel 🌈┊анонсіки → TG -1002684811671
+2025-10-16 23:59:54,237 - INFO - 📥 Collecting messages from Discord...
+2025-10-16 23:59:54,509 - INFO - ✅ Found 5 messages in channel 🌈┊анонсіки
+2025-10-16 23:59:54,513 - INFO - ✅ Channel 🌈┊анонсіки sync completed!
+2025-10-16 23:59:54,513 - INFO - 🔄 Starting sync of channel 🕋┊official-links → TG -1002684811671
+2025-10-16 23:59:54,514 - INFO - 📥 Collecting messages from Discord...
+2025-10-16 23:59:54,779 - INFO - ✅ Found 4 messages in channel 🕋┊official-links
+2025-10-16 23:59:54,780 - INFO - ✅ Channel 🕋┊official-links sync completed!
+2025-10-16 23:59:54,780 - INFO - 🔄 Starting sync of channel 🎑┊buidlpad → TG -1002684811671
+2025-10-16 23:59:54,780 - INFO - 📥 Collecting messages from Discord...
+2025-10-16 23:59:55,050 - INFO - ✅ Found 6 messages in channel 🎑┊buidlpad
+2025-10-16 23:59:55,668 - INFO - Received signal 2, initiating shutdown...
+2025-10-16 23:59:55,668 - INFO - 🛑 Shutdown signal received
+2025-10-16 23:59:55,668 - INFO - 🧹 Starting cleanup...
+2025-10-16 23:59:55,815 - INFO - ✅ Discord client closed
+2025-10-16 23:59:55,824 - INFO - 💾 Data saved successfully
+2025-10-16 23:59:55,824 - INFO - 🏁 Bot shutdown complete
+2025-10-17 00:05:39,097 - INFO - Loaded config from C:\Users\gerbera\Desktop\Parser V3.0\config.yaml
+2025-10-17 00:05:39,097 - INFO - Loaded 56 direct mappings and 56 parent mappings
+2025-10-17 00:05:39,741 - INFO - 🚀 Starting bot initialization...
+2025-10-17 00:05:39,747 - INFO - Loaded 572 message links
+2025-10-17 00:05:39,748 - INFO - Loaded 79 checkpoints
+2025-10-17 00:05:39,748 - INFO - Bot components initialized successfully
+2025-10-17 00:05:39,751 - INFO - ✅ Bot components initialized successfully
+2025-10-17 00:05:39,752 - INFO - 🔍 Health check loop started
+2025-10-17 00:05:39,752 - INFO - 🧹 Memory cleanup task started
+2025-10-17 00:05:42,981 - INFO - 🚀 Бот запущено, починаю ініціалізацію...
+2025-10-17 00:05:42,981 - INFO - Started worker for channel 1409805939225395200
+2025-10-17 00:05:42,981 - INFO - Started worker for channel 1409805939225395200
+2025-10-17 00:05:42,982 - INFO - Started worker for channel 1409805054252417105
+2025-10-17 00:05:42,982 - INFO - Started worker for channel 1409805054252417105
+2025-10-17 00:05:42,982 - INFO - Started worker for channel 1409806099632226436
+2025-10-17 00:05:42,982 - INFO - Started worker for channel 1409806099632226436
+2025-10-17 00:05:42,982 - INFO - Started worker for channel 1409805698639859843
+2025-10-17 00:05:42,982 - INFO - Started worker for channel 1409805698639859843
+2025-10-17 00:05:42,982 - INFO - Started worker for channel 1427208931855568980
+2025-10-17 00:05:42,983 - INFO - Started worker for channel 1427208931855568980
+2025-10-17 00:05:42,983 - INFO - Started worker for channel 1410685017579065424
+2025-10-17 00:05:42,983 - INFO - Started worker for channel 1410685017579065424
+2025-10-17 00:05:42,983 - INFO - Started worker for channel 1410684877979910325
+2025-10-17 00:05:42,983 - INFO - Started worker for channel 1410684877979910325
+2025-10-17 00:05:42,983 - INFO - Started worker for channel 1379424897616318535
+2025-10-17 00:05:42,983 - INFO - Started worker for channel 1379424897616318535
+2025-10-17 00:05:42,983 - INFO - Started worker for channel 1379446979829956618
+2025-10-17 00:05:42,984 - INFO - Started worker for channel 1379446979829956618
+2025-10-17 00:05:42,984 - INFO - Started worker for channel 1379419532216635402
+2025-10-17 00:05:42,984 - INFO - Started worker for channel 1379419532216635402
+2025-10-17 00:05:42,984 - INFO - Started worker for channel 1379419560100495502
+2025-10-17 00:05:42,984 - INFO - Started worker for channel 1379419560100495502
+2025-10-17 00:05:42,984 - INFO - Started worker for channel 1411988404249296928
+2025-10-17 00:05:42,984 - INFO - Started worker for channel 1411988404249296928
+2025-10-17 00:05:42,984 - INFO - Started worker for channel 1411988720692887592
+2025-10-17 00:05:42,985 - INFO - Started worker for channel 1411988720692887592
+2025-10-17 00:05:42,985 - INFO - Started worker for channel 1411989089963606086
+2025-10-17 00:05:42,985 - INFO - Started worker for channel 1411989089963606086
+2025-10-17 00:05:42,985 - INFO - Started worker for channel 1379446809612779611
+2025-10-17 00:05:42,985 - INFO - Started worker for channel 1379446809612779611
+2025-10-17 00:05:42,985 - INFO - Started worker for channel 1379418407816003705
+2025-10-17 00:05:42,985 - INFO - Started worker for channel 1379418407816003705
+2025-10-17 00:05:42,985 - INFO - Started worker for channel 1379186367980114031
+2025-10-17 00:05:42,986 - INFO - Started worker for channel 1379186367980114031
+2025-10-17 00:05:42,986 - INFO - Started worker for channel 1379446575511769181
+2025-10-17 00:05:42,986 - INFO - Started worker for channel 1379446575511769181
+2025-10-17 00:05:42,986 - INFO - Started worker for channel 1379186369087406131
+2025-10-17 00:05:42,986 - INFO - Started worker for channel 1379186369087406131
+2025-10-17 00:05:42,986 - INFO - Started worker for channel 1379184272597979176
+2025-10-17 00:05:42,986 - INFO - Started worker for channel 1379184272597979176
+2025-10-17 00:05:42,986 - INFO - Started worker for channel 1379184317095481364
+2025-10-17 00:05:42,986 - INFO - Started worker for channel 1379184317095481364
+2025-10-17 00:05:42,987 - INFO - Started worker for channel 1379184207850504222
+2025-10-17 00:05:42,987 - INFO - Started worker for channel 1379184207850504222
+2025-10-17 00:05:42,987 - INFO - Started worker for channel 1379367920819376208
+2025-10-17 00:05:42,987 - INFO - Started worker for channel 1379367920819376208
+2025-10-17 00:05:42,987 - INFO - Started worker for channel 1379367961428623370
+2025-10-17 00:05:42,987 - INFO - Started worker for channel 1379367961428623370
+2025-10-17 00:05:42,987 - INFO - Started worker for channel 1412702231849074769
+2025-10-17 00:05:42,988 - INFO - Started worker for channel 1412702231849074769
+2025-10-17 00:05:42,988 - INFO - Started worker for channel 1414548284508344432
+2025-10-17 00:05:42,988 - INFO - Started worker for channel 1414548284508344432
+2025-10-17 00:05:42,988 - INFO - Started worker for channel 1379143457964032060
+2025-10-17 00:05:42,988 - INFO - Started worker for channel 1379143457964032060
+2025-10-17 00:05:42,988 - INFO - Started worker for channel 1379143565107789844
+2025-10-17 00:05:42,988 - INFO - Started worker for channel 1379143565107789844
+2025-10-17 00:05:42,988 - INFO - Started worker for channel 1379441248166875226
+2025-10-17 00:05:42,989 - INFO - Started worker for channel 1379441248166875226
+2025-10-17 00:05:42,989 - INFO - Started worker for channel 1379111962989957214
+2025-10-17 00:05:42,989 - INFO - Started worker for channel 1379111962989957214
+2025-10-17 00:05:42,989 - INFO - Started worker for channel 1379109958519492768
+2025-10-17 00:05:42,989 - INFO - Started worker for channel 1379109958519492768
+2025-10-17 00:05:42,989 - INFO - Started worker for channel 1379111537704304741
+2025-10-17 00:05:42,989 - INFO - Started worker for channel 1379111537704304741
+2025-10-17 00:05:42,989 - INFO - Started worker for channel 1410170279132532817
+2025-10-17 00:05:42,990 - INFO - Started worker for channel 1410170279132532817
+2025-10-17 00:05:42,990 - INFO - Started worker for channel 1379443804465135718
+2025-10-17 00:05:42,990 - INFO - Started worker for channel 1379443804465135718
+2025-10-17 00:05:42,990 - INFO - Started worker for channel 1379148846839369748
+2025-10-17 00:05:42,990 - INFO - Started worker for channel 1379148846839369748
+2025-10-17 00:05:42,990 - INFO - Started worker for channel 1379149059394244658
+2025-10-17 00:05:42,990 - INFO - Started worker for channel 1379149059394244658
+2025-10-17 00:05:42,990 - INFO - Started worker for channel 1379149077991915622
+2025-10-17 00:05:42,991 - INFO - Started worker for channel 1379149077991915622
+2025-10-17 00:05:42,991 - INFO - Started worker for channel 1379149099969806458
+2025-10-17 00:05:42,991 - INFO - Started worker for channel 1379149099969806458
+2025-10-17 00:05:42,991 - INFO - Started worker for channel 1379149148418347150
+2025-10-17 00:05:42,991 - INFO - Started worker for channel 1379149148418347150
+2025-10-17 00:05:42,991 - INFO - Started worker for channel 1379145836474269736
+2025-10-17 00:05:42,991 - INFO - Started worker for channel 1379145836474269736
+2025-10-17 00:05:42,992 - INFO - Started worker for channel 1379145891021066393
+2025-10-17 00:05:42,992 - INFO - Started worker for channel 1379145891021066393
+2025-10-17 00:05:42,992 - INFO - Started worker for channel 1379144997965664457
+2025-10-17 00:05:42,992 - INFO - Started worker for channel 1379144997965664457
+2025-10-17 00:05:42,992 - INFO - Started worker for channel 1379148686138937415
+2025-10-17 00:05:42,993 - INFO - Started worker for channel 1379148686138937415
+2025-10-17 00:05:42,993 - INFO - Started worker for channel 1407005425261478028
+2025-10-17 00:05:42,993 - INFO - Started worker for channel 1407005425261478028
+2025-10-17 00:05:42,993 - INFO - Started worker for channel 1407072139009458269
+2025-10-17 00:05:42,993 - INFO - Started worker for channel 1407072139009458269
+2025-10-17 00:05:42,993 - INFO - Started worker for channel 1410299679387947181
+2025-10-17 00:05:42,993 - INFO - Started worker for channel 1410299679387947181
+2025-10-17 00:05:42,994 - INFO - Started worker for channel 1428067067113898227
+2025-10-17 00:05:42,994 - INFO - Started worker for channel 1428067067113898227
+2025-10-17 00:05:42,994 - INFO - Started worker for channel 1407006152281292903
+2025-10-17 00:05:42,994 - INFO - Started worker for channel 1407006152281292903
+2025-10-17 00:05:42,995 - INFO - Started worker for channel 1412730180979654657
+2025-10-17 00:05:42,995 - INFO - Started worker for channel 1412730180979654657
+2025-10-17 00:05:42,995 - INFO - Started worker for channel 1412744113316561027
+2025-10-17 00:05:42,995 - INFO - Started worker for channel 1412744113316561027
+2025-10-17 00:05:42,995 - INFO - Started worker for channel 1413423893280067714
+2025-10-17 00:05:42,995 - INFO - Started worker for channel 1413423893280067714
+2025-10-17 00:05:42,995 - INFO - Started worker for channel 1379185227720560711
+2025-10-17 00:05:42,995 - INFO - Started worker for channel 1379185227720560711
+2025-10-17 00:05:42,996 - INFO - Started worker for channel 1379185139308822638
+2025-10-17 00:05:42,996 - INFO - Started worker for channel 1379185139308822638
+2025-10-17 00:05:42,996 - INFO - Started worker for channel 1379097506113130636
+2025-10-17 00:05:42,996 - INFO - Started worker for channel 1379097506113130636
+2025-10-17 00:05:42,996 - INFO - Started worker for channel 1379144559308574823
+2025-10-17 00:05:42,996 - INFO - Started worker for channel 1379144559308574823
+2025-10-17 00:05:42,996 - INFO - Started worker for channel 1379144494095798312
+2025-10-17 00:05:42,997 - INFO - Started worker for channel 1379144494095798312
+2025-10-17 00:05:42,997 - INFO - Starting full automatic resync of all channels
+2025-10-17 00:05:42,997 - INFO - Bot initialization complete
+2025-10-17 00:05:42,998 - INFO - Starting full resync of 56 channels
+2025-10-17 00:05:42,998 - INFO - 🔄 Starting sync of channel ⛏️┊фармінг-стратегії → TG -1002684811671
+2025-10-17 00:05:42,999 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:05:43,298 - INFO - ✅ Found 3 messages in channel ⛏️┊фармінг-стратегії
+2025-10-17 00:05:43,299 - INFO - ✅ Channel ⛏️┊фармінг-стратегії sync completed!
+2025-10-17 00:05:43,299 - INFO - 🔄 Starting sync of channel ⚙️┊інструментарій → TG -1002684811671
+2025-10-17 00:05:43,299 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:05:43,572 - INFO - ✅ Found 1 messages in channel ⚙️┊інструментарій
+2025-10-17 00:05:43,572 - INFO - ✅ Channel ⚙️┊інструментарій sync completed!
+2025-10-17 00:05:43,573 - INFO - 🔄 Starting sync of channel 💲┊стейбл-стратегії → TG -1002684811671
+2025-10-17 00:05:43,573 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:05:43,891 - INFO - ✅ Found 1 messages in channel 💲┊стейбл-стратегії
+2025-10-17 00:05:43,891 - INFO - ✅ Channel 💲┊стейбл-стратегії sync completed!
+2025-10-17 00:05:43,891 - INFO - 🔄 Starting sync of channel ☀️┊лендінг-стратегії → TG -1002684811671
+2025-10-17 00:05:43,891 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:05:44,679 - INFO - ✅ Found 1 messages in channel ☀️┊лендінг-стратегії
+2025-10-17 00:05:44,680 - INFO - ✅ Channel ☀️┊лендінг-стратегії sync completed!
+2025-10-17 00:05:44,680 - INFO - 🔄 Starting sync of channel 📢анонси → TG -1002684811671
+2025-10-17 00:05:44,680 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:05:44,931 - INFO - ✅ Found 1 messages in channel 📢анонси
+2025-10-17 00:05:44,932 - INFO - ✅ Channel 📢анонси sync completed!
+2025-10-17 00:05:44,932 - INFO - 🔄 Starting sync of channel 📰┊анонси-та-апдейти → TG -1002684811671
+2025-10-17 00:05:44,932 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:05:45,242 - INFO - ✅ Found 6 messages in channel 📰┊анонси-та-апдейти
+2025-10-17 00:05:47,492 - INFO - ✅ Channel 📰┊анонси-та-апдейти sync completed!
+2025-10-17 00:05:47,493 - INFO - 🔄 Starting sync of channel ⚒️┊інструментарій → TG -1002684811671
+2025-10-17 00:05:47,493 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:05:47,808 - INFO - ✅ Found 2 messages in channel ⚒️┊інструментарій
+2025-10-17 00:05:47,809 - INFO - ✅ Channel ⚒️┊інструментарій sync completed!
+2025-10-17 00:05:47,809 - INFO - 🔄 Starting sync of channel 💡┊ідеї-по-тємкам → TG -1002684811671
+2025-10-17 00:05:47,809 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:05:48,121 - INFO - ✅ Found 12 messages in channel 💡┊ідеї-по-тємкам
+2025-10-17 00:05:51,139 - INFO - ✅ Channel 💡┊ідеї-по-тємкам sync completed!
+2025-10-17 00:05:51,139 - INFO - 🔄 Starting sync of channel 🌈┊анонсіки → TG -1002684811671
+2025-10-17 00:05:51,139 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:05:51,663 - INFO - ✅ Found 5 messages in channel 🌈┊анонсіки
+2025-10-17 00:05:51,664 - INFO - ✅ Channel 🌈┊анонсіки sync completed!
+2025-10-17 00:05:51,664 - INFO - 🔄 Starting sync of channel 🕋┊official-links → TG -1002684811671
+2025-10-17 00:05:51,664 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:05:51,927 - INFO - ✅ Found 4 messages in channel 🕋┊official-links
+2025-10-17 00:05:51,927 - INFO - ✅ Channel 🕋┊official-links sync completed!
+2025-10-17 00:05:51,927 - INFO - 🔄 Starting sync of channel 🎑┊buidlpad → TG -1002684811671
+2025-10-17 00:05:51,927 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:05:52,660 - INFO - ✅ Found 6 messages in channel 🎑┊buidlpad
+2025-10-17 00:05:54,663 - INFO - ✅ Channel 🎑┊buidlpad sync completed!
+2025-10-17 00:05:54,663 - INFO - 🔄 Starting sync of channel 🌅┊legion → TG -1002684811671
+2025-10-17 00:05:54,663 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:05:54,944 - INFO - ✅ Found 2 messages in channel 🌅┊legion
+2025-10-17 00:05:56,944 - INFO - ✅ Channel 🌅┊legion sync completed!
+2025-10-17 00:05:56,945 - INFO - 🔄 Starting sync of channel 🌄┊coinlist → TG -1002684811671
+2025-10-17 00:05:56,945 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:05:57,509 - INFO - ✅ Found 4 messages in channel 🌄┊coinlist
+2025-10-17 00:05:59,515 - INFO - ✅ Channel 🌄┊coinlist sync completed!
+2025-10-17 00:05:59,515 - INFO - 🔄 Starting sync of channel 🎇┊інші-сейли → TG -1002684811671
+2025-10-17 00:05:59,515 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:05:59,832 - INFO - ✅ Found 2 messages in channel 🎇┊інші-сейли
+2025-10-17 00:05:59,833 - INFO - ✅ Channel 🎇┊інші-сейли sync completed!
+2025-10-17 00:05:59,833 - INFO - 🔄 Starting sync of channel 🎴┊анонсіки → TG -1002684811671
+2025-10-17 00:05:59,833 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:06:00,083 - INFO - ✅ Found 3 messages in channel 🎴┊анонсіки
+2025-10-17 00:06:00,083 - INFO - ✅ Channel 🎴┊анонсіки sync completed!
+2025-10-17 00:06:00,084 - INFO - 🔄 Starting sync of channel ⚔️┊official-links → TG -1002684811671
+2025-10-17 00:06:00,084 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:06:00,329 - INFO - ✅ Found 0 messages in channel ⚔️┊official-links
+2025-10-17 00:06:00,330 - INFO - ✅ Channel ⚔️┊official-links sync completed!
+2025-10-17 00:06:00,330 - INFO - 🔄 Starting sync of channel 🔍┊project-rewiev → TG -1002684811671
+2025-10-17 00:06:00,330 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:06:00,647 - INFO - ✅ Found 5 messages in channel 🔍┊project-rewiev
+2025-10-17 00:06:06,445 - INFO - ✅ Channel 🔍┊project-rewiev sync completed!
+2025-10-17 00:06:06,445 - INFO - 🔄 Starting sync of channel 💰┊актуальний-портфель → TG -1002684811671
+2025-10-17 00:06:06,445 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:06:06,696 - INFO - ✅ Found 3 messages in channel 💰┊актуальний-портфель
+2025-10-17 00:06:06,696 - INFO - ✅ Channel 💰┊актуальний-портфель sync completed!
+2025-10-17 00:06:06,696 - INFO - 🔄 Starting sync of channel 🔗┊official-links → TG -1002684811671
+2025-10-17 00:06:06,696 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:06:07,049 - INFO - ✅ Found 1 messages in channel 🔗┊official-links
+2025-10-17 00:06:09,791 - INFO - ✅ Channel 🔗┊official-links sync completed!
+2025-10-17 00:06:09,791 - INFO - 🔄 Starting sync of channel 😈┊project-guides → TG -1002684811671
+2025-10-17 00:06:09,792 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:06:10,092 - INFO - ✅ Found 1 messages in channel 😈┊project-guides
+2025-10-17 00:06:10,092 - INFO - ✅ Channel 😈┊project-guides sync completed!
+2025-10-17 00:06:10,092 - INFO - 🔄 Starting sync of channel 🔗┊official-links → TG -1002684811671
+2025-10-17 00:06:10,093 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:06:10,351 - INFO - ✅ Found 0 messages in channel 🔗┊official-links
+2025-10-17 00:06:10,351 - INFO - ✅ Channel 🔗┊official-links sync completed!
+2025-10-17 00:06:10,352 - INFO - 🔄 Starting sync of channel 🔊┊announcements → TG -1002684811671
+2025-10-17 00:06:10,352 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:06:10,650 - INFO - ✅ Found 1 messages in channel 🔊┊announcements
+2025-10-17 00:06:10,650 - INFO - ✅ Channel 🔊┊announcements sync completed!
+2025-10-17 00:06:10,650 - INFO - 🔄 Starting sync of channel 🧾┊project-guides → TG -1002684811671
+2025-10-17 00:06:10,650 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:06:10,978 - INFO - ✅ Found 7 messages in channel 🧾┊project-guides
+2025-10-17 00:06:10,978 - INFO - ✅ Channel 🧾┊project-guides sync completed!
+2025-10-17 00:06:10,978 - INFO - 🔄 Starting sync of channel 🔗┊official-links → TG -1002684811671
+2025-10-17 00:06:10,978 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:06:11,243 - INFO - ✅ Found 2 messages in channel 🔗┊official-links
+2025-10-17 00:06:11,243 - INFO - ✅ Channel 🔗┊official-links sync completed!
+2025-10-17 00:06:11,243 - INFO - 🔄 Starting sync of channel 🎇┊анонси → TG -1002684811671
+2025-10-17 00:06:11,243 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:06:11,558 - INFO - ✅ Found 5 messages in channel 🎇┊анонси
+2025-10-17 00:06:11,558 - INFO - ✅ Channel 🎇┊анонси sync completed!
+2025-10-17 00:06:11,558 - INFO - 🔄 Starting sync of channel 🪙┊project-activities → TG -1002684811671
+2025-10-17 00:06:11,558 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:06:11,791 - INFO - ✅ Found 2 messages in channel 🪙┊project-activities
+2025-10-17 00:06:13,931 - INFO - ✅ Channel 🪙┊project-activities sync completed!
+2025-10-17 00:06:13,931 - INFO - 🔄 Starting sync of channel 🧾┊project-guides → TG -1002684811671
+2025-10-17 00:06:13,931 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:06:14,295 - INFO - ✅ Found 10 messages in channel 🧾┊project-guides
+2025-10-17 00:06:16,413 - INFO - ✅ Channel 🧾┊project-guides sync completed!
+2025-10-17 00:06:16,414 - INFO - 🔄 Starting sync of channel 🔗┊official-links → TG -1002684811671
+2025-10-17 00:06:16,414 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:06:16,828 - INFO - ✅ Found 1 messages in channel 🔗┊official-links
+2025-10-17 00:06:16,829 - INFO - ✅ Channel 🔗┊official-links sync completed!
+2025-10-17 00:06:16,829 - INFO - 🔄 Starting sync of channel 🎴┊анонсіки → TG -1002684811671
+2025-10-17 00:06:16,829 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:06:17,094 - INFO - ✅ Found 5 messages in channel 🎴┊анонсіки
+2025-10-17 00:06:19,198 - INFO - ✅ Channel 🎴┊анонсіки sync completed!
+2025-10-17 00:06:19,199 - INFO - 🔄 Starting sync of channel 🧾┊project-review → TG -1002684811671
+2025-10-17 00:06:19,199 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:06:19,574 - INFO - ✅ Found 5 messages in channel 🧾┊project-review
+2025-10-17 00:06:19,574 - INFO - ✅ Channel 🧾┊project-review sync completed!
+2025-10-17 00:06:19,574 - INFO - 🔄 Starting sync of channel 🔊┊announcements → TG -1002684811671
+2025-10-17 00:06:19,574 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:06:19,853 - INFO - ✅ Found 5 messages in channel 🔊┊announcements
+2025-10-17 00:06:19,853 - INFO - ✅ Channel 🔊┊announcements sync completed!
+2025-10-17 00:06:19,853 - INFO - 🔄 Starting sync of channel 🔗┊official-links → TG -1002684811671
+2025-10-17 00:06:19,854 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:06:20,308 - INFO - ✅ Found 2 messages in channel 🔗┊official-links
+2025-10-17 00:06:20,308 - INFO - ✅ Channel 🔗┊official-links sync completed!
+2025-10-17 00:06:20,308 - INFO - 🔄 Starting sync of channel 💎┊доларові-амби → TG -1002684811671
+2025-10-17 00:06:20,308 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:06:20,571 - INFO - ✅ Found 3 messages in channel 💎┊доларові-амби
+2025-10-17 00:06:20,571 - INFO - ✅ Channel 💎┊доларові-амби sync completed!
+2025-10-17 00:06:20,571 - INFO - 🔄 Starting sync of channel 👍┊взаємні-лайки → TG -1002684811671
+2025-10-17 00:06:20,571 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:06:21,069 - INFO - ✅ Found 24 messages in channel 👍┊взаємні-лайки
+2025-10-17 00:06:27,497 - INFO - Progress: 41.7% (10/24)
+2025-10-17 00:06:33,713 - INFO - ✅ Channel 👍┊взаємні-лайки sync completed!
+2025-10-17 00:06:33,714 - INFO - 🔄 Starting sync of channel 🕵┊амбасадорство → TG -1002684811671
+2025-10-17 00:06:33,714 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:06:34,009 - INFO - ✅ Found 3 messages in channel 🕵┊амбасадорство
+2025-10-17 00:06:34,010 - INFO - ✅ Channel 🕵┊амбасадорство sync completed!
+2025-10-17 00:06:34,010 - INFO - 🔄 Starting sync of channel 🥷┊тестнети → TG -1002684811671
+2025-10-17 00:06:34,010 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:06:34,258 - INFO - ✅ Found 4 messages in channel 🥷┊тестнети
+2025-10-17 00:06:34,258 - INFO - ✅ Channel 🥷┊тестнети sync completed!
+2025-10-17 00:06:34,258 - INFO - 🔄 Starting sync of channel 🫅┊ретро → TG -1002684811671
+2025-10-17 00:06:34,259 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:06:34,619 - INFO - ✅ Found 3 messages in channel 🫅┊ретро
+2025-10-17 00:06:34,619 - INFO - ✅ Channel 🫅┊ретро sync completed!
+2025-10-17 00:06:34,619 - INFO - 🔄 Starting sync of channel 🎨┊нфт → TG -1002684811671
+2025-10-17 00:06:34,619 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:06:34,974 - INFO - ✅ Found 3 messages in channel 🎨┊нфт
+2025-10-17 00:06:34,974 - INFO - ✅ Channel 🎨┊нфт sync completed!
+2025-10-17 00:06:34,974 - INFO - 🔄 Starting sync of channel 📜┊інші-активності → TG -1002684811671
+2025-10-17 00:06:34,974 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:06:35,231 - INFO - ✅ Found 1 messages in channel 📜┊інші-активності
+2025-10-17 00:06:35,231 - INFO - ✅ Channel 📜┊інші-активності sync completed!
+2025-10-17 00:06:35,232 - INFO - 🔄 Starting sync of channel 🤑┊профіт-учасників → TG -1002684811671
+2025-10-17 00:06:35,232 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:06:35,585 - INFO - ✅ Found 19 messages in channel 🤑┊профіт-учасників
+2025-10-17 00:06:36,967 - ERROR - Error sending image.png to Telegram: Flood control exceeded. Retry in 9 seconds
+2025-10-17 00:06:36,967 - ERROR - Failed to send image image.png: Flood control exceeded. Retry in 9 seconds
+2025-10-17 00:06:45,513 - INFO - ⏱️ Slow message processing: 1406680606733107201 took 9.93s
+2025-10-17 00:07:13,275 - ERROR - Error sending image.png to Telegram: Flood control exceeded. Retry in 32 seconds
+2025-10-17 00:07:13,276 - ERROR - Failed to send image image.png: Flood control exceeded. Retry in 32 seconds
+2025-10-17 00:07:13,638 - ERROR - Error sending image.png to Telegram: Flood control exceeded. Retry in 32 seconds
+2025-10-17 00:07:13,638 - ERROR - Failed to send image image.png: Flood control exceeded. Retry in 32 seconds
+2025-10-17 00:07:13,644 - INFO - Progress: 52.6% (10/19)
+2025-10-17 00:07:16,385 - ERROR - Error sending 1758269589643.jpg to Telegram: Flood control exceeded. Retry in 29 seconds
+2025-10-17 00:07:16,385 - ERROR - Failed to send image 1758269589643.jpg: Flood control exceeded. Retry in 29 seconds
+2025-10-17 00:07:17,023 - ERROR - Error sending 1758268583917.jpg to Telegram: Flood control exceeded. Retry in 28 seconds
+2025-10-17 00:07:17,023 - ERROR - Failed to send image 1758268583917.jpg: Flood control exceeded. Retry in 28 seconds
+2025-10-17 00:07:19,042 - INFO - ✅ Channel 🤑┊профіт-учасників sync completed!
+2025-10-17 00:07:19,042 - INFO - 🔄 Starting sync of channel 🏅┊досягнення-учасників → TG -1002684811671
+2025-10-17 00:07:19,042 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:07:19,380 - INFO - ✅ Found 1 messages in channel 🏅┊досягнення-учасників
+2025-10-17 00:07:19,380 - INFO - ✅ Channel 🏅┊досягнення-учасників sync completed!
+2025-10-17 00:07:19,380 - INFO - 🔄 Starting sync of channel 📡┊feedbeck → TG -1002684811671
+2025-10-17 00:07:19,380 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:07:19,638 - INFO - ✅ Found 4 messages in channel 📡┊feedbeck
+2025-10-17 00:07:19,638 - INFO - ✅ Channel 📡┊feedbeck sync completed!
+2025-10-17 00:07:19,638 - INFO - 🔄 Starting sync of channel 💎┊lifechanges → TG -1002684811671
+2025-10-17 00:07:19,639 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:07:19,894 - INFO - ✅ Found 3 messages in channel 💎┊lifechanges
+2025-10-17 00:07:19,895 - INFO - ✅ Channel 💎┊lifechanges sync completed!
+2025-10-17 00:07:19,895 - INFO - 🔄 Starting sync of channel 〽️┊біржові-є-будні → TG -1002684811671
+2025-10-17 00:07:19,895 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:07:20,261 - ERROR - ❌ Error syncing channel 1407005425261478028: Logger._log() got an unexpected keyword argument 'end'
+Traceback (most recent call last):
+  File "C:\Users\gerbera\Desktop\Parser V3.0\main.py", line 2191, in full_resync_all_channels
+    logger.info(f"📥 Collected {msg_count} messages...", end="\r")
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\gerbera\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1520, in info
+    self._log(INFO, msg, args, **kwargs)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: Logger._log() got an unexpected keyword argument 'end'
+2025-10-17 00:07:20,267 - INFO - 🔄 Starting sync of channel ⚖️┊інструментарій → TG -1002684811671
+2025-10-17 00:07:20,268 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:07:20,569 - INFO - ✅ Found 5 messages in channel ⚖️┊інструментарій
+2025-10-17 00:07:20,569 - INFO - ✅ Channel ⚖️┊інструментарій sync completed!
+2025-10-17 00:07:20,569 - INFO - 🔄 Starting sync of channel 🪓┊на-подумай → TG -1002684811671
+2025-10-17 00:07:20,569 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:07:22,587 - INFO - ✅ Found 4 messages in channel 🪓┊на-подумай
+2025-10-17 00:07:22,587 - INFO - ✅ Channel 🪓┊на-подумай sync completed!
+2025-10-17 00:07:22,588 - INFO - 🔄 Starting sync of channel ‼️┊flash-news → TG -1002684811671
+2025-10-17 00:07:22,588 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:07:22,847 - INFO - ✅ Found 2 messages in channel ‼️┊flash-news
+2025-10-17 00:07:22,847 - INFO - ✅ Channel ‼️┊flash-news sync completed!
+2025-10-17 00:07:22,848 - INFO - 🔄 Starting sync of channel 🟡┊точка-входа-влад → TG -1002684811671
+2025-10-17 00:07:22,848 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:07:23,372 - ERROR - ❌ Error syncing channel 1407006152281292903: Logger._log() got an unexpected keyword argument 'end'
+Traceback (most recent call last):
+  File "C:\Users\gerbera\Desktop\Parser V3.0\main.py", line 2191, in full_resync_all_channels
+    logger.info(f"📥 Collected {msg_count} messages...", end="\r")
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\gerbera\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1520, in info
+    self._log(INFO, msg, args, **kwargs)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: Logger._log() got an unexpected keyword argument 'end'
+2025-10-17 00:07:23,373 - INFO - 🔄 Starting sync of channel 🔵┊точка-входа-олег → TG -1002684811671
+2025-10-17 00:07:23,374 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:07:23,802 - INFO - ✅ Found 47 messages in channel 🔵┊точка-входа-олег
+2025-10-17 00:07:24,057 - ERROR - Error sending text to Telegram: Flood control exceeded. Retry in 21 seconds
+2025-10-17 00:07:24,057 - ERROR - Failed to send text: Flood control exceeded. Retry in 21 seconds
+2025-10-17 00:07:26,173 - ERROR - Error sending text to Telegram: Flood control exceeded. Retry in 19 seconds
+2025-10-17 00:07:26,173 - ERROR - Failed to send text: Flood control exceeded. Retry in 19 seconds
+2025-10-17 00:07:28,255 - ERROR - Error sending text to Telegram: Flood control exceeded. Retry in 17 seconds
+2025-10-17 00:07:28,255 - ERROR - Failed to send text: Flood control exceeded. Retry in 17 seconds
+2025-10-17 00:07:30,334 - ERROR - Error sending text to Telegram: Flood control exceeded. Retry in 15 seconds
+2025-10-17 00:07:30,335 - ERROR - Failed to send text: Flood control exceeded. Retry in 15 seconds
+2025-10-17 00:07:34,479 - ERROR - Error sending text to Telegram: Flood control exceeded. Retry in 11 seconds
+2025-10-17 00:07:34,479 - ERROR - Failed to send text: Flood control exceeded. Retry in 11 seconds
+2025-10-17 00:07:36,547 - ERROR - Error sending text to Telegram: Flood control exceeded. Retry in 9 seconds
+2025-10-17 00:07:36,548 - ERROR - Failed to send text: Flood control exceeded. Retry in 9 seconds
+2025-10-17 00:07:45,679 - INFO - ⏱️ Slow message processing: 1416798401277853857 took 7.11s
+2025-10-17 00:07:49,943 - INFO - Progress: 21.3% (10/47)
+2025-10-17 00:08:19,299 - INFO - ✅ Channel 🔵┊точка-входа-олег sync completed!
+2025-10-17 00:08:19,300 - INFO - 🔄 Starting sync of channel 🟠┊точка-входа-сергій → TG -1002684811671
+2025-10-17 00:08:19,300 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:08:19,635 - INFO - ✅ Found 0 messages in channel 🟠┊точка-входа-сергій
+2025-10-17 00:08:19,635 - INFO - ✅ Channel 🟠┊точка-входа-сергій sync completed!
+2025-10-17 00:08:19,635 - INFO - 🔄 Starting sync of channel 🟢┊точка-входа-ілля → TG -1002684811671
+2025-10-17 00:08:19,635 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:08:20,088 - ERROR - ❌ Error syncing channel 1413423893280067714: Logger._log() got an unexpected keyword argument 'end'
+Traceback (most recent call last):
+  File "C:\Users\gerbera\Desktop\Parser V3.0\main.py", line 2191, in full_resync_all_channels
+    logger.info(f"📥 Collected {msg_count} messages...", end="\r")
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\gerbera\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1520, in info
+    self._log(INFO, msg, args, **kwargs)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: Logger._log() got an unexpected keyword argument 'end'
+2025-10-17 00:08:20,089 - INFO - 🔄 Starting sync of channel ⚡┊fast-signals → TG -1002684811671
+2025-10-17 00:08:20,089 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:08:20,320 - INFO - ✅ Found 0 messages in channel ⚡┊fast-signals
+2025-10-17 00:08:20,320 - INFO - ✅ Channel ⚡┊fast-signals sync completed!
+2025-10-17 00:08:20,320 - INFO - 🔄 Starting sync of channel 🔗┊official-links → TG -1002684811671
+2025-10-17 00:08:20,320 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:08:20,718 - INFO - ✅ Found 0 messages in channel 🔗┊official-links
+2025-10-17 00:08:20,718 - INFO - ✅ Channel 🔗┊official-links sync completed!
+2025-10-17 00:08:20,718 - INFO - 🔄 Starting sync of channel ⚔️┊офіційні-посилання → TG -1002684811671
+2025-10-17 00:08:20,719 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:08:21,016 - INFO - ✅ Found 1 messages in channel ⚔️┊офіційні-посилання
+2025-10-17 00:08:21,017 - INFO - ✅ Channel ⚔️┊офіційні-посилання sync completed!
+2025-10-17 00:08:21,017 - INFO - 🔄 Starting sync of channel 📥┊вижимка-по-трансляціям → TG -1002684811671
+2025-10-17 00:08:21,017 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:08:21,244 - INFO - ✅ Found 0 messages in channel 📥┊вижимка-по-трансляціям
+2025-10-17 00:08:21,245 - INFO - ✅ Channel 📥┊вижимка-по-трансляціям sync completed!
+2025-10-17 00:08:21,245 - INFO - 🔄 Starting sync of channel 🔁┊записи-ефірів → TG -1002684811671
+2025-10-17 00:08:21,245 - INFO - 📥 Collecting messages from Discord...
+2025-10-17 00:08:21,523 - INFO - ✅ Found 2 messages in channel 🔁┊записи-ефірів
+2025-10-17 00:08:21,524 - INFO - ✅ Channel 🔁┊записи-ефірів sync completed!
+2025-10-17 00:08:21,524 - INFO - 🎉 Full automatic sync of all channels completed!
+2025-10-17 00:09:09,614 - INFO - Received signal 2, initiating shutdown...
+2025-10-17 00:09:09,614 - INFO - 🛑 Shutdown signal received
+2025-10-17 00:09:09,614 - INFO - 🧹 Starting cleanup...
+2025-10-17 00:09:09,754 - INFO - ✅ Discord client closed
+2025-10-17 00:09:09,762 - INFO - 💾 Data saved successfully
+2025-10-17 00:09:09,762 - INFO - 🏁 Bot shutdown complete
+2025-10-17 00:20:00,191 - INFO - Loaded config from C:\Users\gerbera\Desktop\Parser V3.0\config.yaml
+2025-10-17 00:20:00,191 - INFO - Loaded 56 direct mappings and 56 parent mappings
+2025-10-17 00:20:00,917 - INFO - 🚀 Starting bot initialization...
+2025-10-17 00:20:00,918 - INFO - Loaded 572 message links
+2025-10-17 00:20:00,919 - INFO - Loaded 79 checkpoints
+2025-10-17 00:20:00,920 - INFO - Bot components initialized successfully
+2025-10-17 00:20:00,920 - INFO - ✅ Bot components initialized successfully
+2025-10-17 00:20:00,920 - INFO - 🔍 Health check loop started
+2025-10-17 00:20:00,920 - INFO - 🧹 Memory cleanup task started
+2025-10-17 00:20:04,228 - INFO - 🚀 Бот запущено, починаю ініціалізацію...
+2025-10-17 00:20:04,229 - INFO - Started worker for channel 1409805939225395200
+2025-10-17 00:20:04,229 - INFO - Started worker for channel 1409805939225395200
+2025-10-17 00:20:04,229 - INFO - Started worker for channel 1409805054252417105
+2025-10-17 00:20:04,229 - INFO - Started worker for channel 1409805054252417105
+2025-10-17 00:20:04,229 - INFO - Started worker for channel 1409806099632226436
+2025-10-17 00:20:04,230 - INFO - Started worker for channel 1409806099632226436
+2025-10-17 00:20:04,230 - INFO - Started worker for channel 1409805698639859843
+2025-10-17 00:20:04,230 - INFO - Started worker for channel 1409805698639859843
+2025-10-17 00:20:04,230 - INFO - Started worker for channel 1427208931855568980
+2025-10-17 00:20:04,230 - INFO - Started worker for channel 1427208931855568980
+2025-10-17 00:20:04,230 - INFO - Started worker for channel 1410685017579065424
+2025-10-17 00:20:04,230 - INFO - Started worker for channel 1410685017579065424
+2025-10-17 00:20:04,230 - INFO - Started worker for channel 1410684877979910325
+2025-10-17 00:20:04,230 - INFO - Started worker for channel 1410684877979910325
+2025-10-17 00:20:04,231 - INFO - Started worker for channel 1379424897616318535
+2025-10-17 00:20:04,231 - INFO - Started worker for channel 1379424897616318535
+2025-10-17 00:20:04,231 - INFO - Started worker for channel 1379446979829956618
+2025-10-17 00:20:04,231 - INFO - Started worker for channel 1379446979829956618
+2025-10-17 00:20:04,231 - INFO - Started worker for channel 1379419532216635402
+2025-10-17 00:20:04,231 - INFO - Started worker for channel 1379419532216635402
+2025-10-17 00:20:04,231 - INFO - Started worker for channel 1379419560100495502
+2025-10-17 00:20:04,231 - INFO - Started worker for channel 1379419560100495502
+2025-10-17 00:20:04,232 - INFO - Started worker for channel 1411988404249296928
+2025-10-17 00:20:04,232 - INFO - Started worker for channel 1411988404249296928
+2025-10-17 00:20:04,232 - INFO - Started worker for channel 1411988720692887592
+2025-10-17 00:20:04,232 - INFO - Started worker for channel 1411988720692887592
+2025-10-17 00:20:04,232 - INFO - Started worker for channel 1411989089963606086
+2025-10-17 00:20:04,232 - INFO - Started worker for channel 1411989089963606086
+2025-10-17 00:20:04,232 - INFO - Started worker for channel 1379446809612779611
+2025-10-17 00:20:04,232 - INFO - Started worker for channel 1379446809612779611
+2025-10-17 00:20:04,232 - INFO - Started worker for channel 1379418407816003705
+2025-10-17 00:20:04,233 - INFO - Started worker for channel 1379418407816003705
+2025-10-17 00:20:04,233 - INFO - Started worker for channel 1379186367980114031
+2025-10-17 00:20:04,233 - INFO - Started worker for channel 1379186367980114031
+2025-10-17 00:20:04,233 - INFO - Started worker for channel 1379446575511769181
+2025-10-17 00:20:04,233 - INFO - Started worker for channel 1379446575511769181
+2025-10-17 00:20:04,233 - INFO - Started worker for channel 1379186369087406131
+2025-10-17 00:20:04,233 - INFO - Started worker for channel 1379186369087406131
+2025-10-17 00:20:04,233 - INFO - Started worker for channel 1379184272597979176
+2025-10-17 00:20:04,234 - INFO - Started worker for channel 1379184272597979176
+2025-10-17 00:20:04,234 - INFO - Started worker for channel 1379184317095481364
+2025-10-17 00:20:04,234 - INFO - Started worker for channel 1379184317095481364
+2025-10-17 00:20:04,234 - INFO - Started worker for channel 1379184207850504222
+2025-10-17 00:20:04,234 - INFO - Started worker for channel 1379184207850504222
+2025-10-17 00:20:04,234 - INFO - Started worker for channel 1379367920819376208
+2025-10-17 00:20:04,234 - INFO - Started worker for channel 1379367920819376208
+2025-10-17 00:20:04,235 - INFO - Started worker for channel 1379367961428623370
+2025-10-17 00:20:04,235 - INFO - Started worker for channel 1379367961428623370
+2025-10-17 00:20:04,235 - INFO - Started worker for channel 1412702231849074769
+2025-10-17 00:20:04,235 - INFO - Started worker for channel 1412702231849074769
+2025-10-17 00:20:04,235 - INFO - Started worker for channel 1414548284508344432
+2025-10-17 00:20:04,235 - INFO - Started worker for channel 1414548284508344432
+2025-10-17 00:20:04,236 - INFO - Started worker for channel 1379143457964032060
+2025-10-17 00:20:04,236 - INFO - Started worker for channel 1379143457964032060
+2025-10-17 00:20:04,236 - INFO - Started worker for channel 1379143565107789844
+2025-10-17 00:20:04,236 - INFO - Started worker for channel 1379143565107789844
+2025-10-17 00:20:04,236 - INFO - Started worker for channel 1379441248166875226
+2025-10-17 00:20:04,236 - INFO - Started worker for channel 1379441248166875226
+2025-10-17 00:20:04,236 - INFO - Started worker for channel 1379111962989957214
+2025-10-17 00:20:04,236 - INFO - Started worker for channel 1379111962989957214
+2025-10-17 00:20:04,237 - INFO - Started worker for channel 1379109958519492768
+2025-10-17 00:20:04,237 - INFO - Started worker for channel 1379109958519492768
+2025-10-17 00:20:04,237 - INFO - Started worker for channel 1379111537704304741
+2025-10-17 00:20:04,237 - INFO - Started worker for channel 1379111537704304741
+2025-10-17 00:20:04,237 - INFO - Started worker for channel 1410170279132532817
+2025-10-17 00:20:04,237 - INFO - Started worker for channel 1410170279132532817
+2025-10-17 00:20:04,238 - INFO - Started worker for channel 1379443804465135718
+2025-10-17 00:20:04,238 - INFO - Started worker for channel 1379443804465135718
+2025-10-17 00:20:04,238 - INFO - Started worker for channel 1379148846839369748
+2025-10-17 00:20:04,238 - INFO - Started worker for channel 1379148846839369748
+2025-10-17 00:20:04,238 - INFO - Started worker for channel 1379149059394244658
+2025-10-17 00:20:04,238 - INFO - Started worker for channel 1379149059394244658
+2025-10-17 00:20:04,238 - INFO - Started worker for channel 1379149077991915622
+2025-10-17 00:20:04,239 - INFO - Started worker for channel 1379149077991915622
+2025-10-17 00:20:04,239 - INFO - Started worker for channel 1379149099969806458
+2025-10-17 00:20:04,239 - INFO - Started worker for channel 1379149099969806458
+2025-10-17 00:20:04,239 - INFO - Started worker for channel 1379149148418347150
+2025-10-17 00:20:04,239 - INFO - Started worker for channel 1379149148418347150
+2025-10-17 00:20:04,239 - INFO - Started worker for channel 1379145836474269736
+2025-10-17 00:20:04,239 - INFO - Started worker for channel 1379145836474269736
+2025-10-17 00:20:04,240 - INFO - Started worker for channel 1379145891021066393
+2025-10-17 00:20:04,240 - INFO - Started worker for channel 1379145891021066393
+2025-10-17 00:20:04,240 - INFO - Started worker for channel 1379144997965664457
+2025-10-17 00:20:04,240 - INFO - Started worker for channel 1379144997965664457
+2025-10-17 00:20:04,240 - INFO - Started worker for channel 1379148686138937415
+2025-10-17 00:20:04,241 - INFO - Started worker for channel 1379148686138937415
+2025-10-17 00:20:04,241 - INFO - Started worker for channel 1407005425261478028
+2025-10-17 00:20:04,241 - INFO - Started worker for channel 1407005425261478028
+2025-10-17 00:20:04,241 - INFO - Started worker for channel 1407072139009458269
+2025-10-17 00:20:04,241 - INFO - Started worker for channel 1407072139009458269
+2025-10-17 00:20:04,241 - INFO - Started worker for channel 1410299679387947181
+2025-10-17 00:20:04,241 - INFO - Started worker for channel 1410299679387947181
+2025-10-17 00:20:04,242 - INFO - Started worker for channel 1428067067113898227
+2025-10-17 00:20:04,242 - INFO - Started worker for channel 1428067067113898227
+2025-10-17 00:20:04,242 - INFO - Started worker for channel 1407006152281292903
+2025-10-17 00:20:04,242 - INFO - Started worker for channel 1407006152281292903
+2025-10-17 00:20:04,242 - INFO - Started worker for channel 1412730180979654657
+2025-10-17 00:20:04,242 - INFO - Started worker for channel 1412730180979654657
+2025-10-17 00:20:04,242 - INFO - Started worker for channel 1412744113316561027
+2025-10-17 00:20:04,242 - INFO - Started worker for channel 1412744113316561027
+2025-10-17 00:20:04,243 - INFO - Started worker for channel 1413423893280067714
+2025-10-17 00:20:04,243 - INFO - Started worker for channel 1413423893280067714
+2025-10-17 00:20:04,243 - INFO - Started worker for channel 1379185227720560711
+2025-10-17 00:20:04,243 - INFO - Started worker for channel 1379185227720560711
+2025-10-17 00:20:04,243 - INFO - Started worker for channel 1379185139308822638
+2025-10-17 00:20:04,243 - INFO - Started worker for channel 1379185139308822638
+2025-10-17 00:20:04,243 - INFO - Started worker for channel 1379097506113130636
+2025-10-17 00:20:04,244 - INFO - Started worker for channel 1379097506113130636
+2025-10-17 00:20:04,244 - INFO - Started worker for channel 1379144559308574823
+2025-10-17 00:20:04,244 - INFO - Started worker for channel 1379144559308574823
+2025-10-17 00:20:04,244 - INFO - Started worker for channel 1379144494095798312
+2025-10-17 00:20:04,244 - INFO - Started worker for channel 1379144494095798312
+2025-10-17 00:20:04,244 - INFO - Skipping full automatic resync (set FORCE_FULL_RESYNC=1 to enable)
+2025-10-17 00:20:04,245 - INFO - Bot initialization complete
+2025-10-17 00:20:04,246 - INFO - 🕘 Startup backfill check: window = last 2 days
+2025-10-17 00:20:04,246 - INFO - 🔄 Backfilling last 2 days for channel 1409805939225395200 → TG -1002684811671
+2025-10-17 00:20:04,528 - INFO - ✅ No messages to backfill for channel 1409805939225395200
+2025-10-17 00:20:04,528 - INFO - 🔄 Backfilling last 2 days for channel 1409805054252417105 → TG -1002684811671
+2025-10-17 00:20:04,791 - INFO - ✅ No messages to backfill for channel 1409805054252417105
+2025-10-17 00:20:04,791 - INFO - 🔄 Backfilling last 2 days for channel 1409806099632226436 → TG -1002684811671
+2025-10-17 00:20:05,005 - INFO - ✅ No messages to backfill for channel 1409806099632226436
+2025-10-17 00:20:05,005 - INFO - 🔄 Backfilling last 2 days for channel 1409805698639859843 → TG -1002684811671
+2025-10-17 00:20:05,293 - INFO - ✅ No messages to backfill for channel 1409805698639859843
+2025-10-17 00:20:05,293 - INFO - 🔄 Backfilling last 2 days for channel 1427208931855568980 → TG -1002684811671
+2025-10-17 00:20:05,523 - INFO - ✅ No messages to backfill for channel 1427208931855568980
+2025-10-17 00:20:05,523 - INFO - 🔄 Backfilling last 2 days for channel 1410685017579065424 → TG -1002684811671
+2025-10-17 00:20:05,793 - INFO - ✅ No messages to backfill for channel 1410685017579065424
+2025-10-17 00:20:05,793 - INFO - 🔄 Backfilling last 2 days for channel 1410684877979910325 → TG -1002684811671
+2025-10-17 00:20:06,124 - INFO - ✅ No messages to backfill for channel 1410684877979910325
+2025-10-17 00:20:06,124 - INFO - 🔄 Backfilling last 2 days for channel 1379424897616318535 → TG -1002684811671
+2025-10-17 00:20:06,474 - INFO - ✅ No messages to backfill for channel 1379424897616318535
+2025-10-17 00:20:06,475 - INFO - ⏭️ Backfill skip for channel 1379446979829956618: recent links found
+2025-10-17 00:20:06,476 - INFO - ⏭️ Backfill skip for channel 1379419532216635402: recent links found
+2025-10-17 00:20:06,477 - INFO - 🔄 Backfilling last 2 days for channel 1379419560100495502 → TG -1002684811671
+2025-10-17 00:20:06,770 - INFO - ✅ No messages to backfill for channel 1379419560100495502
+2025-10-17 00:20:06,771 - INFO - 🔄 Backfilling last 2 days for channel 1411988404249296928 → TG -1002684811671
+2025-10-17 00:20:07,000 - INFO - ✅ No messages to backfill for channel 1411988404249296928
+2025-10-17 00:20:07,001 - INFO - 🔄 Backfilling last 2 days for channel 1411988720692887592 → TG -1002684811671
+2025-10-17 00:20:07,279 - INFO - ✅ No messages to backfill for channel 1411988720692887592
+2025-10-17 00:20:07,279 - INFO - ⏭️ Backfill skip for channel 1411989089963606086: recent links found
+2025-10-17 00:20:07,279 - INFO - 🔄 Backfilling last 2 days for channel 1379446809612779611 → TG -1002684811671
+2025-10-17 00:20:07,553 - INFO - ✅ No messages to backfill for channel 1379446809612779611
+2025-10-17 00:20:07,553 - INFO - 🔄 Backfilling last 2 days for channel 1379418407816003705 → TG -1002684811671
+2025-10-17 00:20:07,767 - INFO - ✅ No messages to backfill for channel 1379418407816003705
+2025-10-17 00:20:07,768 - INFO - ⏭️ Backfill skip for channel 1379186367980114031: recent links found
+2025-10-17 00:20:07,768 - INFO - 🔄 Backfilling last 2 days for channel 1379446575511769181 → TG -1002684811671
+2025-10-17 00:20:07,989 - INFO - ✅ No messages to backfill for channel 1379446575511769181
+2025-10-17 00:20:07,990 - INFO - 🔄 Backfilling last 2 days for channel 1379186369087406131 → TG -1002684811671
+2025-10-17 00:20:08,275 - INFO - ✅ No messages to backfill for channel 1379186369087406131
+2025-10-17 00:20:08,276 - INFO - 🔄 Backfilling last 2 days for channel 1379184272597979176 → TG -1002684811671
+2025-10-17 00:20:09,545 - INFO - ✅ No messages to backfill for channel 1379184272597979176
+2025-10-17 00:20:09,545 - INFO - 🔄 Backfilling last 2 days for channel 1379184317095481364 → TG -1002684811671
+2025-10-17 00:20:09,871 - INFO - ✅ No messages to backfill for channel 1379184317095481364
+2025-10-17 00:20:09,872 - INFO - 🔄 Backfilling last 2 days for channel 1379184207850504222 → TG -1002684811671
+2025-10-17 00:20:10,186 - INFO - ✅ No messages to backfill for channel 1379184207850504222
+2025-10-17 00:20:10,186 - INFO - 🔄 Backfilling last 2 days for channel 1379367920819376208 → TG -1002684811671
+2025-10-17 00:20:10,472 - INFO - ✅ No messages to backfill for channel 1379367920819376208
+2025-10-17 00:20:10,473 - INFO - 🔄 Backfilling last 2 days for channel 1379367961428623370 → TG -1002684811671
+2025-10-17 00:20:10,674 - INFO - ✅ No messages to backfill for channel 1379367961428623370
+2025-10-17 00:20:10,674 - INFO - ⏭️ Backfill skip for channel 1412702231849074769: recent links found
+2025-10-17 00:20:10,674 - INFO - 🔄 Backfilling last 2 days for channel 1414548284508344432 → TG -1002684811671
+2025-10-17 00:20:10,886 - INFO - ✅ No messages to backfill for channel 1414548284508344432
+2025-10-17 00:20:10,887 - INFO - ⏭️ Backfill skip for channel 1379143457964032060: recent links found
+2025-10-17 00:20:10,887 - INFO - 🔄 Backfilling last 2 days for channel 1379143565107789844 → TG -1002684811671
+2025-10-17 00:20:11,108 - INFO - ✅ No messages to backfill for channel 1379143565107789844
+2025-10-17 00:20:11,109 - INFO - 🔄 Backfilling last 2 days for channel 1379441248166875226 → TG -1002684811671
+2025-10-17 00:20:11,361 - INFO - ✅ No messages to backfill for channel 1379441248166875226
+2025-10-17 00:20:11,361 - INFO - ⏭️ Backfill skip for channel 1379111962989957214: recent links found
+2025-10-17 00:20:11,362 - INFO - ⏭️ Backfill skip for channel 1379109958519492768: recent links found
+2025-10-17 00:20:11,362 - INFO - 🔄 Backfilling last 2 days for channel 1379111537704304741 → TG -1002684811671
+2025-10-17 00:20:11,673 - INFO - ✅ No messages to backfill for channel 1379111537704304741
+2025-10-17 00:20:11,674 - INFO - ⏭️ Backfill skip for channel 1410170279132532817: recent links found
+2025-10-17 00:20:11,674 - INFO - ⏭️ Backfill skip for channel 1379443804465135718: recent links found
+2025-10-17 00:20:11,674 - INFO - 🔄 Backfilling last 2 days for channel 1379148846839369748 → TG -1002684811671
+2025-10-17 00:20:11,934 - INFO - ✅ No messages to backfill for channel 1379148846839369748
+2025-10-17 00:20:11,934 - INFO - 🔄 Backfilling last 2 days for channel 1379149059394244658 → TG -1002684811671
+2025-10-17 00:20:12,230 - INFO - ✅ No messages to backfill for channel 1379149059394244658
+2025-10-17 00:20:12,230 - INFO - 🔄 Backfilling last 2 days for channel 1379149077991915622 → TG -1002684811671
+2025-10-17 00:20:12,526 - INFO - ✅ No messages to backfill for channel 1379149077991915622
+2025-10-17 00:20:12,526 - INFO - 🔄 Backfilling last 2 days for channel 1379149099969806458 → TG -1002684811671
+2025-10-17 00:20:12,802 - INFO - ✅ No messages to backfill for channel 1379149099969806458
+2025-10-17 00:20:12,803 - INFO - 🔄 Backfilling last 2 days for channel 1379149148418347150 → TG -1002684811671
+2025-10-17 00:20:13,116 - INFO - ✅ No messages to backfill for channel 1379149148418347150
+2025-10-17 00:20:13,117 - INFO - 🔄 Backfilling last 2 days for channel 1379145836474269736 → TG -1002684811671
+2025-10-17 00:20:13,383 - INFO - ✅ No messages to backfill for channel 1379145836474269736
+2025-10-17 00:20:13,383 - INFO - 🔄 Backfilling last 2 days for channel 1379145891021066393 → TG -1002684811671
+2025-10-17 00:20:13,639 - INFO - ✅ No messages to backfill for channel 1379145891021066393
+2025-10-17 00:20:13,639 - INFO - 🔄 Backfilling last 2 days for channel 1379144997965664457 → TG -1002684811671
+2025-10-17 00:20:13,861 - INFO - ✅ No messages to backfill for channel 1379144997965664457
+2025-10-17 00:20:13,862 - INFO - 🔄 Backfilling last 2 days for channel 1379148686138937415 → TG -1002684811671
+2025-10-17 00:20:14,112 - INFO - ✅ No messages to backfill for channel 1379148686138937415
+2025-10-17 00:20:14,113 - INFO - ⏭️ Backfill skip for channel 1407005425261478028: recent links found
+2025-10-17 00:20:14,113 - INFO - 🔄 Backfilling last 2 days for channel 1407072139009458269 → TG -1002684811671
+2025-10-17 00:20:14,372 - INFO - ✅ No messages to backfill for channel 1407072139009458269
+2025-10-17 00:20:14,372 - INFO - 🔄 Backfilling last 2 days for channel 1410299679387947181 → TG -1002684811671
+2025-10-17 00:20:14,608 - INFO - ✅ No messages to backfill for channel 1410299679387947181
+2025-10-17 00:20:14,608 - INFO - ⏭️ Backfill skip for channel 1428067067113898227: recent links found
+2025-10-17 00:20:14,608 - INFO - 🔄 Backfilling last 2 days for channel 1407006152281292903 → TG -1002684811671
+2025-10-17 00:20:14,898 - INFO - ✅ No messages to backfill for channel 1407006152281292903
+2025-10-17 00:20:14,899 - INFO - ⏭️ Backfill skip for channel 1412730180979654657: recent links found
+2025-10-17 00:20:14,899 - INFO - 🔄 Backfilling last 2 days for channel 1412744113316561027 → TG -1002684811671
+2025-10-17 00:20:15,133 - INFO - ✅ No messages to backfill for channel 1412744113316561027
+2025-10-17 00:20:15,133 - INFO - ⏭️ Backfill skip for channel 1413423893280067714: recent links found
+2025-10-17 00:20:15,133 - INFO - 🔄 Backfilling last 2 days for channel 1379185227720560711 → TG -1002684811671
+2025-10-17 00:20:15,377 - INFO - ✅ No messages to backfill for channel 1379185227720560711
+2025-10-17 00:20:15,377 - INFO - 🔄 Backfilling last 2 days for channel 1379185139308822638 → TG -1002684811671
+2025-10-17 00:20:15,720 - INFO - ✅ No messages to backfill for channel 1379185139308822638
+2025-10-17 00:20:15,721 - INFO - 🔄 Backfilling last 2 days for channel 1379097506113130636 → TG -1002684811671
+2025-10-17 00:20:15,951 - INFO - ✅ No messages to backfill for channel 1379097506113130636
+2025-10-17 00:20:15,952 - INFO - 🔄 Backfilling last 2 days for channel 1379144559308574823 → TG -1002684811671
+2025-10-17 00:20:16,184 - INFO - ✅ No messages to backfill for channel 1379144559308574823
+2025-10-17 00:20:16,184 - INFO - ⏭️ Backfill skip for channel 1379144494095798312: recent links found
+2025-10-17 00:20:16,184 - INFO - 🎉 Startup backfill check completed
+2025-10-17 00:21:02,060 - INFO - Started worker for channel 1379145731323203785
+2025-10-17 00:22:14,849 - INFO - Message 3459 already deleted or not found
+2025-10-17 00:22:30,655 - INFO - Received signal 2, initiating shutdown...
+2025-10-17 00:22:30,656 - INFO - 🛑 Shutdown signal received
+2025-10-17 00:22:30,656 - INFO - 🧹 Starting cleanup...
+2025-10-17 00:22:30,795 - INFO - ✅ Discord client closed
+2025-10-17 00:22:30,801 - INFO - 💾 Data saved successfully
+2025-10-17 00:22:30,802 - INFO - 🏁 Bot shutdown complete
